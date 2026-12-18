@@ -26,7 +26,7 @@ To train the reference CNN, run it for 1 epoch first to check it works, and then
 
     python code/train_cnn.py --train data/train.npz --val data/val.npz --loss mse --epochs 30
 
-Colab or Kaggle GPUs are fine for this, it'll be really slow on a laptop CPU.
+Colab , Kaggle or your laptop's d-GPUs are fine for this, it'll be really slow on a laptop CPU.
 
 Don't push the `.npz` datasets or `.pt` model files, they're too big for GitHub.
 
