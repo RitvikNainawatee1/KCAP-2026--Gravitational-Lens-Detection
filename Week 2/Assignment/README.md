@@ -1,6 +1,6 @@
 # Week 2 Assignment
 
-The assignment is in `Week 2 Assignment.ipynb`, and the deadline is 30 December 2026.
+Deadline: 4 January 2027.
 
 It uses the two Week 2 notebooks, so go through those first. Some cells ask you to copy functions straight from them.
 
